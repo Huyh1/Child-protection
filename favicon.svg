@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- 盾牌背景 -->
+  <defs>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#5DBFE6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3A9BC4;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="innerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFE066;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFD54F;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- 圆形背景 -->
+  <circle cx="32" cy="32" r="30" fill="url(#shieldGrad)" stroke="#3A9BC4" stroke-width="2"/>
+  <!-- 盾牌形状 -->
+  <path d="M32 10 L44 14 L44 30 C44 40 32 54 32 54 C32 54 20 40 20 30 L20 14 Z" fill="url(#innerGrad)" stroke="#E6C200" stroke-width="1.5"/>
+  <!-- 盾牌内的儿童安全标志 -->
+  <circle cx="32" cy="28" r="6" fill="#FF8A80" stroke="#FF5252" stroke-width="1"/>
+  <path d="M27 36 L27 44 L37 44 L37 36 C37 33 32 32 32 32 C32 32 27 33 27 36" fill="none" stroke="#FF8A80" stroke-width="2" stroke-linecap="round"/>
+  <!-- 星星点缀 -->
+  <circle cx="22" cy="18" r="2" fill="#FFFFFF" opacity="0.8"/>
+  <circle cx="42" cy="44" r="1.5" fill="#FFFFFF" opacity="0.6"/>
+</svg>
